@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "blender": {
+            "command": "python",
+            "args": [
+                "-m",
+                
+                "blender-mcp"
+            ]
+        }
+    }
+}
